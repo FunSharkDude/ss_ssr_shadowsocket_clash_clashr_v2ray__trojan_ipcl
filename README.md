@@ -13,15 +13,15 @@ https://tagss.pro/#/auth/uymBgx8S
 
 2）Anycast全球加速技术，节点速度高达2Gbps，秒开4k、支持8K，IPLC，中转应有尽有，高峰期稳定，体验宛如身在海外，提供香/日/韩/台/新/美/俄/加/德/英/法/土/荷/印/阿根廷/澳大利亚/巴西等多国节点 全V2ray节点，高速稳定不怕墙，流媒体解锁，服务态度友好，提供美区APPleId，可以单独定制套餐VIP，现在注册即可白嫖三天体验套餐（优惠码：599_f3cz8bzm），特别提供0.1倍率节点，**全场8折优惠码：summer08**。
 
-https://flafflnk01.flaff9.cc/auth/register?code=dzyz
+https://flafflnk01.flaff9.cc/#/register?code=dzyz
 
 3）全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿。节点包括香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体，解锁 ChatGPT。**提供不限时纯流量一次性套餐，月付23即可拥有888G大流量**
 
-https://tmsreta.top/zh/#/auth/signup;referral=3h8G4ZaQ
+https://liltpupu.top/#/register?code=3h8G4ZaQ
 
 4）高级专线大机场，原生IP，节点包括，港，台，美，日，新，韩，印，菲，加拿大，阿根廷，英，法，德，意大利，荷兰，俄罗斯，土耳其，澳大利亚，埃及，新西兰，南非等，带宽跑满，特殊时期不受影响，服务态度好，非常稳定，高速不限速，当地流媒体全解锁。
 
-https://s.gtna.net/aff.php?aff=2437
+https://s.gtnb.net/invite/umKnm3kLJ2FF
 
 5）全中转大带宽，IEPL专线，不限速高端专线机场，秒开4K，支持8K！不限速，所有节点x1倍率。节点包括香港，日本，韩国，台湾，新加坡，泰国，马来西亚，菲律宾，越南，印度尼西亚，德国，英国，法国，土耳其，巴西，阿根廷等。流媒体解锁，支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯等主流流媒体。支持ChatGPT、Claude等AI tools，高性能Trojan协议，不限制设备登录数。
 
@@ -47,7 +47,7 @@ https://in.mesl.cloud/#/register?code=hRteYPbP
 
 1）初级机场，适合偶尔爬梯子的童鞋，Netflix等主流流媒体解锁，节点包括：港，日，新加坡，美国，英国，德国，印度，加拿大，**新注册免费试用 3 天100g流量，白菜价最低月付3元350G。**
 
-https://dash.fscloud.app/#/register?code=rsFPPHnq
+https://web.fscloud.app/#/register?code=rsFPPHnq
 
 2）全大陆中转高速稳定，低延时线路，4K视频秒载，解锁Netflix，Disney+，Hulu等流媒体和ChatGPT，有纯“流量”套餐，节点地区包括：港，新加坡，日本，台湾，美国，英国，法国，荷兰，越南等。24小时快速工单支持。注册即可享受免费试用。**月最低14，享受120G大流量，30元即可享受150G不限时流量**
 
@@ -63,7 +63,7 @@ https://mojie.app/register?aff=kaPXUS5U
 
 5）全中转大机场，拥有 100+ 节点 4K 视频无卡顿、8K 超清流畅。套餐可联系客服定制。节点包括包括香港，台湾，美国，日本，新加坡，韩国，越南，马来西亚，印度，德国，俄罗斯，英国，加拿大，乌克兰等。解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime等主流流媒体。提供不限时流量，用完即止。
 
-https://plinkc.sbs/#/register?code=jbMDxER5
+https://plinkc.top/#/register?code=jbMDxER5
 
 ************************************************** 初 级 机 场 区 *******************************************************
 
